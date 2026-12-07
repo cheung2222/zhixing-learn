@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/zhixing-learn/_next/static/chunks/1sbrktlnelc1t.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"container-x flex min-h-[60vh] flex-col items-center justify-center py-24 text-center","children":[["$","p",null,{"className":"text-[13px] font-semibold uppercase tracking-[0.16em] text-primary","children":"404"}],["$","h1",null,{"className":"mt-3 text-[clamp(28px,4vw,42px)] font-extrabold text-fg","children":"页面未找到"}],["$","p",null,{"className":"mt-4 max-w-md text-[16px] leading-relaxed text-fg-soft","children":"抱歉，您访问的页面不存在或已被移动。可以从首页重新开始，或直接去课程库看看。"}],["$","div",null,{"className":"mt-8 flex flex-wrap items-center justify-center gap-3","children":[["$","$La",null,{"className":"inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-150 select-none bg-primary-strong text-white hover:bg-primary-deep px-6 py-3 text-[15px] shadow-sm","href":"/","children":["返回首页",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$La",null,{"href":"/courses","className":"inline-flex items-center gap-1.5 px-4 py-3 text-[15px] font-semibold text-primary hover:text-primary-deep","children":["浏览课程",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","1",{"name":"description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","meta","2",{"name":"application-name","content":"知行学"}],["$","meta","3",{"name":"keywords","content":"教育 AI,AI 学习平台,自适应学习,AI 导师,智能备课,学习计划"}],["$","meta","4",{"property":"og:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","5",{"property":"og:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","meta","6",{"property":"og:site_name","content":"知行学"}],["$","meta","7",{"property":"og:locale","content":"zh_CN"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","11",{"name":"twitter:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","link","12",{"rel":"icon","href":"/zhixing-learn/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"/zhixing-learn/icon.svg?icon.25o4wgmgi-ygm.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","14",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"egQWVmQmzMtoeSOLZeCvs"}
+d:null
+15:true
+8:300
+8:C
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"

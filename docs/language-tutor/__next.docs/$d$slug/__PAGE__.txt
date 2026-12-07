@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/zhixing-learn/_next/static/chunks/1sbrktlnelc1t.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/zhixing-learn/_next/static/chunks/42oq-0sb_fpcu.js"
+d:I[49005,["$3","$c"],"Reveal"]
+e:I[22016,["$3","$c"],""]
+f:I[97367,["$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"container-x section-y","children":["$","$Ld",null,{"children":["$","article",null,{"className":"mx-auto max-w-3xl","children":[["$","nav",null,{"className":"mb-6 text-[13px] text-fg-mute","aria-label":"面包屑","children":[["$","$Le",null,{"href":"/docs","className":"hover:text-primary","children":"文档中心"}],["$","span",null,{"className":"mx-1.5","children":"/"}],["$","span",null,{"className":"text-fg","children":"语伴导师指南"}]]}],["$","h1",null,{"className":"display-title text-[clamp(28px,3.5vw,40px)] text-fg","children":"语伴导师指南"}],["$","div",null,{"className":"mt-10 space-y-10","children":[["$","section","如何选择语言与导师",{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"如何选择语言与导师"}],["$","p",null,{"className":"mt-3 text-[16px] leading-[1.9] text-fg-soft","children":"进入语伴导师后选择目标语言与导师风格（耐心讲解 / 正常语速 / 进阶挑战）。"}]]}],["$","section","母语切换怎么用",{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"母语切换怎么用"}],["$","p",null,{"className":"mt-3 text-[16px] leading-[1.9] text-fg-soft","children":"对话中点任意句子即可查看母语精讲；也可设置为自动在难句处插入讲解。"}]]}],["$","section","复盘包含什么",{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"复盘包含什么"}],["$","p",null,{"className":"mt-3 text-[16px] leading-[1.9] text-fg-soft","children":"逐句对照你的原句与推荐表达、高频错误归纳、下次练习重点。"}]]}]]}]]}]}]}],[["$","script","script-0",{"src":"/zhixing-learn/_next/static/chunks/42oq-0sb_fpcu.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"language-tutor","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"docs","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"语伴导师指南 · 文档 · 知行学"}],["$","meta","1",{"name":"description","content":"进入语伴导师后选择目标语言与导师风格（耐心讲解 / 正常语速 / 进阶挑战）。"}],["$","meta","2",{"name":"application-name","content":"知行学"}],["$","meta","3",{"name":"keywords","content":"教育 AI,AI 学习平台,自适应学习,AI 导师,智能备课,学习计划"}],["$","meta","4",{"property":"og:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","5",{"property":"og:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","meta","6",{"property":"og:site_name","content":"知行学"}],["$","meta","7",{"property":"og:locale","content":"zh_CN"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","11",{"name":"twitter:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","link","12",{"rel":"icon","href":"/zhixing-learn/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"/zhixing-learn/icon.svg?icon.25o4wgmgi-ygm.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","14",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"egQWVmQmzMtoeSOLZeCvs"}
+11:null
+19:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"

@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/zhixing-learn/_next/static/chunks/1sbrktlnelc1t.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/zhixing-learn/_next/static/chunks/42oq-0sb_fpcu.js"
+b:I[49005,["$3","$a"],"Reveal"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"container-x section-y","children":["$","$Lb",null,{"children":["$","article",null,{"className":"mx-auto max-w-3xl","children":[["$","h1",null,{"className":"display-title text-[clamp(28px,3.5vw,40px)] text-fg","children":"隐私政策"}],["$","p",null,{"className":"mt-3 text-[13px] text-fg-mute","children":"最近更新：2026 年 12 月 1 日 · 示例文本，上线前需法务审核"}],["$","div",null,{"className":"mt-10 space-y-8 text-[16px] leading-[1.9] text-fg-soft","children":[["$","section",null,{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"一、我们收集的信息"}],["$","p",null,{"className":"mt-3","children":"为提供学习服务，我们可能收集：账号信息（邮箱或手机号）、学习行为数据（计划、练习、掌握度）、 你主动上传的内容（提问、作业照片），以及基础的设备与日志信息用于安全与稳定性。"}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"二、信息如何被使用"}],["$","p",null,{"className":"mt-3","children":"仅用于：提供与改进学习功能（如生成计划、批改、推荐复习）、保障账号与服务安全、 在获得同意的前提下发送产品通知。我们不会出售你的个人信息。"}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"三、本机文件与桌面端"}],["$","p",null,{"className":"mt-3","children":"桌面端在你授权后可读写本机文件。默认情况下，这些文件的内容仅在本机处理，不上传服务器； 仅当你主动使用需要云端能力的功能时，才会按最小必要范围传输。"}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"四、你的权利"}],["$","p",null,{"className":"mt-3","children":"你可以访问、更正或删除个人数据，导出学习记录，撤回授权，并注销账号。 如需协助，请联系 privacy@zhixing-learn.example.com（示例邮箱）。"}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-[20px] font-bold text-fg","children":"五、未成年人保护"}],["$","p",null,{"className":"mt-3","children":"若用户为未成年人，建议在监护人指导下使用。我们对未成年人数据采取更严格的最小化处理原则。"}]]}]]}]]}]}]}],[["$","script","script-0",{"src":"/zhixing-learn/_next/static/chunks/42oq-0sb_fpcu.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"privacy","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"隐私政策 · 知行学"}],["$","meta","1",{"name":"description","content":"知行学隐私政策：我们收集什么、如何使用、如何保护你的数据。"}],["$","meta","2",{"name":"application-name","content":"知行学"}],["$","meta","3",{"name":"keywords","content":"教育 AI,AI 学习平台,自适应学习,AI 导师,智能备课,学习计划"}],["$","meta","4",{"property":"og:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","5",{"property":"og:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","meta","6",{"property":"og:site_name","content":"知行学"}],["$","meta","7",{"property":"og:locale","content":"zh_CN"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"知行学 · 教育 AI Agent 学习平台"}],["$","meta","11",{"name":"twitter:description","content":"知行学是面向学生、教师与家长的教育 AI Agent 学习平台：目标规划、学习闭环、双语辅导与教学助手一体，核心功能永久免费。"}],["$","link","12",{"rel":"icon","href":"/zhixing-learn/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"/zhixing-learn/icon.svg?icon.25o4wgmgi-ygm.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","14",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"u":"$@16","b":"egQWVmQmzMtoeSOLZeCvs"}
+e:null
+16:true
+8:300
+8:C
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
