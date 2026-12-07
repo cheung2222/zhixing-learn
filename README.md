@@ -20,6 +20,20 @@ npm start            # 生产预览
 
 要求：Node.js 20+（开发环境实测 Node 22）。
 
+## 部署（GitHub Pages）
+
+线上地址：https://cheung2222.github.io/zhixing-learn/
+
+当前采用 **`gh-pages` 分支直发**（仓库 Pages 设置：Source = Deploy from a branch，分支 `gh-pages`，目录 `/`）。更新站点：
+
+```bash
+EXPORT=1 npm run build    # 静态导出到 out/（子路径 /zhixing-learn，GitHub Pages 项目页）
+# 将 out/ 内容推送到 gh-pages 分支（需带 .nojekyll 文件，否则 _next/ 资源会被 Jekyll 忽略）
+```
+
+`.github/workflows/deploy-pages.yml` 为 GitHub Actions 自动部署工作流（`EXPORT=1` 构建 + deploy-pages），
+当前未启用（Pages 源为分支直发）；如需切回自动部署，把 Pages 源改回 GitHub Actions 即可。
+
 ## 技术栈
 
 | 项 | 选型 |
